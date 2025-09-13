@@ -1,4 +1,3 @@
-```markdown
 # YTP Deluxe — Web Prototype
 
 This repository contains a client-side prototype for a "YTP Deluxe" web app that provides many YouTube Poop (YTP) style effects, previews, and export features.
